@@ -1,0 +1,20 @@
+Zona: Centro
+Promedio CO2: 388.43
+Prediccion: 407.50
+
+Zona: Industrial
+Promedio CO2: 450.20
+Prediccion: 478.00
+
+Zona: Residencial
+Promedio CO2: 400.00
+Prediccion: 400.00
+
+Zona: Vial
+Promedio CO2: 465.97
+Prediccion: 546.00
+
+Zona: Parque
+Promedio CO2: 375.83
+Prediccion: 389.30
+
